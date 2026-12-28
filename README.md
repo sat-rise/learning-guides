@@ -6,8 +6,8 @@
 
 | If this happened in Math | Open this guide |
 | --- | --- |
-| My answer works on only one side of the equation. | [Linear equations](math/linear-equations.md) |
-| I found one unknown but lost track of what the question asked for. | [Systems of equations](math/systems-of-equations.md) |
+| I found the variable but answered in the wrong units. | [Linear equations](math/linear-equations.md) |
+| My pair of numbers satisfies only one condition. | [Systems of equations](math/systems-of-equations.md) |
 | I got different answers depending on which number I divided by. | [Percentages](math/percentages.md) |
 
 | If this happened in Reading and Writing | Open this guide |
@@ -15,6 +15,15 @@
 | I chose punctuation by listening for a pause. | [Sentence boundaries](reading-writing/sentence-boundaries.md) |
 | Two connecting words sounded equally natural. | [Transitions](reading-writing/transitions.md) |
 | My choice was accurate but did not answer the prompt. | [Rhetorical synthesis](reading-writing/rhetorical-synthesis.md) |
+
+## Turn a mistake into a next step
+
+| Question | Free study tool |
+| --- | --- |
+| How do I tell a rule gap from a calculation slip? | [SAT mistake classification guide](resources/mistake-classification.md) |
+| What should I actually write in an error log? | [SAT error review examples](resources/error-review-examples.md) |
+| Can I use the skill without a hint? | [SAT skill mastery checklist](resources/skill-mastery-checklist.md) |
+| What should I practice tomorrow? | [SAT practice planning guide](resources/practice-planning.md) |
 
 ## Build a short practice routine
 
