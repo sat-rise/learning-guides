@@ -1,6 +1,6 @@
 # Rhetorical synthesis · Which facts serve the goal?
 
-Read the writing goal first. Underline the action it asks for, such as *compare*, *illustrate* or *introduce*. A choice can be accurate and still leave that action unfinished.
+Read the writing goal first. Underline the action it asks for, such as *compare*, *illustrate* or *introduce*. A common mistake is to check only factual accuracy. A choice can be accurate and still leave that action unfinished.
 
 ## Notes for both tasks
 
@@ -35,5 +35,19 @@ Read the writing goal first. Underline the action it asks for, such as *compare*
 </details>
 
 **Tomorrow** — Write one sentence emphasizing a similarity. Decide which numbers you can omit.
+
+<details>
+<summary>Check the follow-up after your next attempt</summary>
+
+“Both lamp designs used the same type of bulb.” No numbers are needed. The note about the bulb directly supports the requested similarity.
+
+</details>
+
+## References and next steps
+
+[College Board content domains](https://satsuite.collegeboard.org/practice/content-domains) · Expression of Ideas  
+[College Board assessment framework for the Digital SAT Suite](https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf)
+
+*Original SAT RISE examples. Updated 2026-12-28.*
 
 [More on rhetorical synthesis at SAT RISE](https://sat-rise.com/learn/reading-writing/rhetorical-synthesis/) · [All guides](../README.md)

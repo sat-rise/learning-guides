@@ -31,6 +31,20 @@ A period followed by a capital letter would also work if it were offered. Read t
 
 </details>
 
-**Tomorrow** — Remove *Although* from the second example and capitalize *The*. Which choices now correctly join or separate the two independent clauses?
+**Tomorrow** — For this follow-up, select all that apply. Remove *Although* from the second example and capitalize *The*. Which choices now correctly join or separate the two independent clauses?
+
+<details>
+<summary>Check the follow-up after your next attempt</summary>
+
+**B and C** both work after the change. A period followed by a capital letter separates two complete sentences. A comma followed by *but* joins the clauses and signals contrast. A comma alone would create a comma splice.
+
+</details>
+
+## References and next steps
+
+[College Board content domains](https://satsuite.collegeboard.org/practice/content-domains) · Standard English Conventions  
+[Purdue OWL on connecting independent clauses](https://owl.purdue.edu/owl/general_writing/punctuation/commas/commas_vs_semicolons.html)
+
+*Original SAT RISE examples. Updated 2026-12-28.*
 
 [More on sentence boundaries at SAT RISE](https://sat-rise.com/learn/reading-writing/sentence-boundaries/) · [All guides](../README.md)
