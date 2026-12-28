@@ -28,4 +28,18 @@ Removing 20% of 240 would give 192. That calculation treats the final count as t
 
 **Tomorrow** — A collection falls from 240 to 200. Explain why its percent decrease is smaller than the percent increase from 200 to 240.
 
+<details>
+<summary>Check the follow-up after your next attempt</summary>
+
+The decrease is 40 divided by 240, or **16⅔%**. The increase is 40 divided by 200, or **20%**. The difference of 40 stays fixed while the base changes.
+
+</details>
+
+## References and next steps
+
+[College Board content domains](https://satsuite.collegeboard.org/practice/content-domains) · Problem-Solving and Data Analysis  
+[OpenStax on discounts and percent applications](https://openstax.org/books/prealgebra-2e/pages/6-3-solve-sales-tax-commission-and-discount-applications)
+
+*Original SAT RISE examples. Updated 2026-12-28.*
+
 [More on percentages at SAT RISE](https://sat-rise.com/learn/math/percentages/) · [All guides](../README.md)

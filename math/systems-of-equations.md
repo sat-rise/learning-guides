@@ -30,4 +30,18 @@ If all 12 were small, revenue would be $36. The extra $16 comes from the $2 diff
 
 **Tomorrow** — Hold the number of badges fixed and increase revenue by $2. What must change about the mix?
 
+<details>
+<summary>Check the follow-up after your next attempt</summary>
+
+Replace one small badge with a large one. **9 large and 3 small** still make 12 badges, with revenue of $45 + $9 = $54.
+
+</details>
+
+## References and next steps
+
+[College Board content domains](https://satsuite.collegeboard.org/practice/content-domains) · Algebra  
+[OpenStax on solving systems by elimination](https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination)
+
+*Original SAT RISE examples. Updated 2026-12-28.*
+
 [More on systems at SAT RISE](https://sat-rise.com/learn/math/systems-of-linear-equations/) · [All guides](../README.md)
